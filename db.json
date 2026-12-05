@@ -139,7 +139,7 @@
       "pkgname": "dhcpcd",
       "pkgversion": "10.5.2",
       "pkgdesc": "Implementation of DHCP client specified in RFC2131. DHCP assigns address to your computer for connecting to a network",
-      "pkgdeps": [""],
+      "pkgdeps": ["glibc","openssl","systemd"],
       "pkgaliases": [""],
       "useflags": [""],
       "sha256sum": "9db96cd8bf79c7b08f00a4bf74af848f0ad2d0d4796df5f3391d1b9baaeb1e2a"
@@ -837,6 +837,15 @@
       "useflags": ["+X","+WAYLAND","-ATTR","-NLS"],
       "sha256sum": "953149f8008aac748629faf29a8084fbc3b2613cbd2f6e472922f90424448da5"
     },
+    "wayland-protocols": { 
+      "pkgname": "wayland-protocols",
+      "pkgversion": "1.49",
+      "pkgdesc": "Contains protocols for Wayland that add functionality outside of protocols in Wayland core",
+      "pkgdeps": ["wayland","meson"],
+      "pkgaliases": [""],
+      "useflags": [""],
+      "sha256sum": "9998bde1e33794c35f80150f889838991cbeab1060fbf1f05be8ac6388b5465f"
+    },
     "wheel": { 
       "pkgname": "wheel",
       "pkgversion": "0.46.3",
@@ -848,12 +857,12 @@
     },
     "which": { 
       "pkgname": "which",
-      "pkgversion": "2.23",
+      "pkgversion": "2.25",
       "pkgdesc": "The which utility is a program which is used to locate programs on a users PATH enviroment variable.",
       "pkgdeps": ["bash","glibc"],
       "pkgaliases": [""],
       "useflags": [""],
-      "sha256sum": "33ec1fd490cb884d658784d16f8a9f6201ba8976c88faa8c2f11d7d51f3fb66c"
+      "sha256sum": "b6778db47d79adf0bf1293d596d617c58f9427d00bba2eaf93fc80e107df7a25"
     },
     "xml-parser": { 
       "pkgname": "xml-parser",
