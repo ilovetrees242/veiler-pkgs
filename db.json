@@ -200,12 +200,12 @@
     },
     "fastfetch": { 
       "pkgname": "fastfetch",
-      "pkgversion": "2.66.0",
+      "pkgversion": "2.72.0",
       "pkgdesc": "A maintained, fast utility used to display system information",
       "pkgdeps": ["cmake","yyjson","glibc"],
       "pkgaliases": ["ff"],
       "useflags": ["+LTO","+WAYLAND"],
-      "sha256sum": "515f92d6135f191dd52a19e8bb3b33a8acf5d05d3a4856cdd726d38501acde10"
+      "sha256sum": "b9f4f82032444768978fba6b9f54af325a35f9d5138f6c2e014be29f7084a9bd"
     },
     "file": { 
       "pkgname": "file",
