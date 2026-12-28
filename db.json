@@ -202,7 +202,7 @@
       "pkgname": "fastfetch",
       "pkgversion": "2.72.0",
       "pkgdesc": "A maintained, fast utility used to display system information",
-      "pkgdeps": ["cmake","yyjson","glibc"],
+      "pkgdeps": ["cmake","yyjson","pkgconf","glibc"],
       "pkgaliases": ["ff"],
       "useflags": ["+LTO","+WAYLAND"],
       "sha256sum": "b9f4f82032444768978fba6b9f54af325a35f9d5138f6c2e014be29f7084a9bd"
@@ -764,6 +764,15 @@
       "pkgaliases": [""],
       "useflags": ["-READLINE","+READLINE","+DEBUG"],
       "sha256sum": "827ac23a261b75b0b17d41aedca13bbf9a0fed8fecfd9dc8790efc1e5e259c43"
+    },
+    "sudo": { 
+      "pkgname": "sudo",
+      "pkgversion": "1.9.17p2",
+      "pkgdesc": "Sudo package allows certain users to executed commands as root",
+      "pkgdeps": ["openssl","zlib","glibc"],
+      "pkgaliases": [""],
+      "useflags": ["-PAM","+PAM","+SELINUX","+GNULD"],
+      "sha256sum": "87b2b8229a4e998fee001ee34e744de99ca41576d144e9df885dd00f614c69fc"
     },
     "synfetch": { 
       "pkgname": "synfetch",
